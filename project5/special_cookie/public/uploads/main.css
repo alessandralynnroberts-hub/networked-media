@@ -1,0 +1,49 @@
+/* next to each selector, write what each of the rules do based on the values they are assigned */
+
+
+body {
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body > section {
+    flex-grow: 1;
+}
+
+body > main {
+    flex-grow: 3;
+    height: auto;
+    scrollbar-width: none;
+overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    filter: blur(2px);
+        color: rgb(251, 251, 120);
+        max-width: 1000px;
+        margin: 20px auto;
+        font-family: OCR A Std, monospace;
+        font-size: 50px;
+        min-height: 0;
+padding: 20px;
+gap: 50px;
+}
+
+
+.face {
+
+width: 900px;
+height: 900px;
+
+
+
+}
+
+#mothervid {
+
+width: 1000;
+    height: 800px;
+
+
+}

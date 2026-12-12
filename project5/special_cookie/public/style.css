@@ -1,0 +1,30 @@
+/* next to each selector, write what each of the rules do based on the values they are assigned */
+
+body{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+ background-color: black;
+}
+
+body > section {
+    flex-grow: 1;
+}
+
+body > main {
+    flex-grow: 3;
+    height: auto;
+    scrollbar-width: none;
+overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    filter: blur(2px);
+        color: rgb(251, 251, 120);
+        max-width: 1000px;
+        margin: 20px auto;
+        font-family: OCR A Std, monospace;
+        font-size: 50px;
+        min-height: 0;
+}

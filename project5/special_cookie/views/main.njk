@@ -1,0 +1,46 @@
+{%extends "layouts/maintemp.njk" %}
+
+{% block title %}home{% endblock %}
+
+{% block content %} 
+
+
+Sorry to take you out of the womb. I know it was nice in there. If you want to be unbirthed, just press "back" in your browser.
+
+<p>
+
+In order give you the most personal and sophisticated mammal mother experience, as mammal mothering is so complex and nuanced, I have layed
+out a couple status options for you to choose your mothering.
+
+</p>
+
+
+<div class ="sliders">
+
+<p>
+
+Horrible<input type="range" id="horrible" min="0" max="100" value="50">Pleasant
+
+</p>
+
+<p>
+
+Annoying<input type="range" id="annoying" min="0" max="100" value="50">Tolerable
+
+</p>
+
+<p>
+
+Dead<input type="range" id="dead" min="0" max="100" value="50">Alive
+
+</p>
+
+<div id="video">
+    <video id="mothervid" controls autoplay loop muted>
+         <source src="/assets/annoyedwolf.mp4" type="video/mp4">
+
+<script src="/mother.js"></script>
+
+{% endblock %}
+
+

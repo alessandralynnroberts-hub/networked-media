@@ -1,0 +1,20 @@
+<html>
+  {# this used to be home.njk, now it is a layout template  #}
+{# all pages are going to follow this structure!!! #}
+  <head>
+    {# block is a placeholder to inject some html depending on the page #}
+    <title>{% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="/uploads/womb.css" />
+    {% block extrastylesheet %} {% endblock %}
+  </head>
+  <body>
+    <section></section>
+    <main>
+     
+    
+      {% block content %} {% endblock %}
+
+    </main>
+    <section></section>
+  </body>
+</html>
